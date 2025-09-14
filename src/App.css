@@ -1,0 +1,126 @@
+/* General page style */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* Main container */
+.container {
+  width: 90%;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.5s ease-in-out;
+  transition: transform 0.3s ease-in-out;
+}
+
+.container:hover {
+  transform: translateY(-5px);
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+h2, h3 {
+  color: #444;
+  margin-top: 20px;
+  border-left: 4px solid #007bff;
+  padding-left: 8px;
+}
+
+/* Upload form */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+input[type="file"] {
+  margin: 10px 0;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 20px;
+  background: linear-gradient(45deg, #007bff, #00c6ff);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(45deg, #0056b3, #0099cc);
+  transform: translateY(-2px);
+}
+
+/* Loading message */
+#loading {
+  text-align: center;
+  margin-top: 15px;
+  font-style: italic;
+  font-weight: bold;
+  color: #555;
+}
+
+/* Result section */
+.result {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 12px;
+  background: #f9f9ff;
+  border: 1px solid #ddd;
+  animation: slideUp 0.6s ease;
+}
+
+#score {
+  font-size: 22px;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.result ul {
+  list-style-type: disc;
+  margin: 10px 0 10px 20px;
+}
+
+.result li {
+  margin-bottom: 5px;
+}
+
+blockquote {
+  display: block;
+  margin-top: 15px;
+  font-style: italic;
+  text-align: center;
+  color: #555;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
